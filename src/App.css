@@ -1,0 +1,19 @@
+#root {
+  max-width: 100vw;
+  margin: auto;
+}
+.UserInfo{
+  width: 70%;
+  padding: 1rem;
+  border-collapse: collapse;
+}
+
+.UserInfo thead th, tbody tr td{
+  border: 1px solid gray;
+  text-align: center;
+}
+.btnsubmit{
+  
+  text-align: center;
+}
+
